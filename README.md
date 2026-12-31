@@ -1,4 +1,4 @@
-# Pedro Paulo Alves (`0xPedrop`)
+# Pedro Paulo (`0xPedrop`)
 
 **Security Engineer & Vulnerability Researcher**
 
